@@ -23,8 +23,8 @@ import os
 import sys
 
 LABEL = (
-    "WARNING: This human needs eight hours of sleep, runs on four, "
-    "and will hold you personally responsible for the difference."
+    "WARNING: This human will check their phone 'for a second' and "
+    "resurface three hours later, older and no wiser."
 )
 
 MAX_CHARS = 180
